@@ -1,0 +1,3 @@
+message types, message types, message types...
+
+TODO: try to simulate group chat without message persistences and caches.
