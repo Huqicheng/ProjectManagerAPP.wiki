@@ -1,4 +1,4 @@
-# The way of action menu works as the BottomNavigationView
+** The way of action menu works as the BottomNavigationView**
    
 Setting using preference fragment   
     
