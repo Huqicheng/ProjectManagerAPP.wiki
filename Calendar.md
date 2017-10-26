@@ -10,3 +10,14 @@ highlight the important dates, and set up the alarm for due dates.
 MaterialCalendarView library is needed in order to implement advanced functions. I'm still working on it.....
 
 MaterialCalendarView library URL: https://github.com/prolificinteractive/material-calendarview
+
+Event interface:
+int id
+int assignedBy
+String eventName
+String eventLocation
+String eventDescription
+String eventStatus
+Date eventDate
+
+
