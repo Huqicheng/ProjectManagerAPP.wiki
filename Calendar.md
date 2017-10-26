@@ -12,12 +12,6 @@ MaterialCalendarView library is needed in order to implement advanced functions.
 MaterialCalendarView library URL: https://github.com/prolificinteractive/material-calendarview
 
 Event interface:
-int id
-int assignedBy
-String eventName
-String eventLocation
-String eventDescription
-String eventStatus
-Date eventDate
+int userId; int assignedBy; String eventName; String eventLocation; String eventDescription; String eventStatus; Date eventDate; List<Int> partnersId;
 
 
