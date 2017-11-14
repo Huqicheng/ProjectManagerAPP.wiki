@@ -11,5 +11,5 @@ XML view is in the res/xml/pre_visualizer.xml
 3. Leave a group
 * popup list   
 4. Chat UI change to look better
-(Optional)
+### (Optional)     
 Notification system
